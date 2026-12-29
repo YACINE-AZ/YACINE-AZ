@@ -19,6 +19,11 @@ I'm Yacine Azzam. I hold a Master's degree in Electronics of Embedded Systems fr
 
 **Air Mouse** moves the cursor with the movement of a hand. An ESP32-S3 reads an MPU6050 accelerometer and gyroscope over I2C, the firmware calibrates and filters the signal, and the computer sees a standard mouse with no driver to install. A working prototype in C++ with PlatformIO, made with Abdelwadoud Zebouchi in 2025.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hand-to-cursor-dark.svg">
+  <img src="assets/hand-to-cursor-light.svg" width="100%" alt="The name yacine azzam written in one stroke. A shaky red line comes first, a clean line follows it and ends in a mouse cursor.">
+</picture>
+
 <table>
   <tr>
     <td width="50%" valign="top">
