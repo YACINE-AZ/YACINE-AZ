@@ -1,7 +1,7 @@
-<picture>
+<a href="https://www.github.com/YACINE-AZ" title="Play again"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/six-dots-dark.svg">
   <img src="assets/six-dots-light.svg" width="100%" alt="Yacine Azzam, ياسين عزام. The six dots of the Arabic name are red LEDs wired to a chip.">
-</picture>
+</picture></a>
 
 # From sensor to screen.
 
@@ -19,10 +19,10 @@ I'm Yacine Azzam. I hold a Master's degree in Electronics of Embedded Systems fr
 
 **Air Mouse** moves the cursor with the movement of a hand. An ESP32-S3 reads an MPU6050 accelerometer and gyroscope over I2C, the firmware calibrates and filters the signal, and the computer sees a standard mouse with no driver to install. A working prototype in C++ with PlatformIO, made with Abdelwadoud Zebouchi in 2025.
 
-<picture>
+<a href="https://github.com/YACINE-AZ/YACINE-AZ/raw/main/assets/hand-to-cursor-play.svg" title="Play on its own"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hand-to-cursor-dark.svg">
   <img src="assets/hand-to-cursor-light.svg" width="100%" alt="The name yacine azzam written in one stroke. A shaky red line comes first, a clean line follows it and ends in a mouse cursor.">
-</picture>
+</picture></a>
 
 <table>
   <tr>
