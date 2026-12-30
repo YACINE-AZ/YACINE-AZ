@@ -39,7 +39,7 @@ I'm Yacine Azzam. I hold a Master's degree in Electronics of Embedded Systems fr
   </tr>
 </table>
 
-**Sanad**, a learning platform for primary school, won First Place at the National Hackathon of Innovation and Digital Design. Team project, at the specification stage.
+**WlaDZ**, a platform of educational games in Arabic for Algerian children, won First Place at the National Hackathon of Innovation and Digital Design. Ten games, some of them in 3D, with Next.js, TypeScript and Three.js. Team project.
 
 **Hirfa** (حرفة, "craft") connects trips in Algeria with the artisans who live near each place. Team project, an interface prototype.
 
